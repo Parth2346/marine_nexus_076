@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    /* Ocean Blue - Primary accent */
+    --primary: 210 85% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 210 85% 65%;
+
+    /* Biodiversity Green - Secondary accent */
+    --secondary: 155 75% 35%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 15% 95%;
+    --muted-foreground: 215 15% 55%;
+
+    --accent: 155 60% 90%;
+    --accent-foreground: 155 75% 25%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 20% 88%;
+    --input: 210 20% 92%;
+    --ring: 210 85% 45%;
+
+    /* Custom marine theme colors */
+    --ocean-primary: 210 85% 45%;
+    --ocean-secondary: 195 75% 55%;
+    --biodiversity-primary: 155 75% 35%;
+    --biodiversity-secondary: 140 60% 45%;
+    
+    /* Gradients */
+    --gradient-ocean: linear-gradient(135deg, hsl(210 85% 45%), hsl(195 75% 55%));
+    --gradient-biodiversity: linear-gradient(135deg, hsl(155 75% 35%), hsl(140 60% 45%));
+    --gradient-subtle: linear-gradient(180deg, hsl(210 20% 98%), hsl(210 15% 95%));
+    
+    /* Shadows */
+    --shadow-ocean: 0 4px 20px -2px hsl(210 85% 45% / 0.2);
+    --shadow-biodiversity: 0 4px 20px -2px hsl(155 75% 35% / 0.2);
+    --shadow-subtle: 0 2px 10px -2px hsl(215 25% 15% / 0.1);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 215 30% 8%;
+    --foreground: 210 20% 92%;
+
+    --card: 215 25% 12%;
+    --card-foreground: 210 20% 92%;
+
+    --popover: 215 25% 12%;
+    --popover-foreground: 210 20% 92%;
+
+    --primary: 210 85% 55%;
+    --primary-foreground: 215 30% 8%;
+    --primary-glow: 210 85% 70%;
+
+    --secondary: 155 75% 45%;
+    --secondary-foreground: 215 30% 8%;
+
+    --muted: 215 20% 18%;
+    --muted-foreground: 215 15% 65%;
+
+    --accent: 155 60% 20%;
+    --accent-foreground: 155 75% 85%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 215 20% 22%;
+    --input: 215 20% 18%;
+    --ring: 210 85% 55%;
+
+    /* Dark mode marine colors */
+    --ocean-primary: 210 85% 55%;
+    --ocean-secondary: 195 75% 65%;
+    --biodiversity-primary: 155 75% 45%;
+    --biodiversity-secondary: 140 60% 55%;
+    
+    /* Dark mode gradients */
+    --gradient-ocean: linear-gradient(135deg, hsl(210 85% 55%), hsl(195 75% 65%));
+    --gradient-biodiversity: linear-gradient(135deg, hsl(155 75% 45%), hsl(140 60% 55%));
+    --gradient-subtle: linear-gradient(180deg, hsl(215 30% 8%), hsl(215 25% 12%));
+    
+    /* Dark mode shadows */
+    --shadow-ocean: 0 4px 20px -2px hsl(210 85% 55% / 0.3);
+    --shadow-biodiversity: 0 4px 20px -2px hsl(155 75% 45% / 0.3);
+    --shadow-subtle: 0 2px 10px -2px hsl(0 0% 0% / 0.2);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
